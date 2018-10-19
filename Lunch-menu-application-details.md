@@ -1,4 +1,4 @@
-## Lunch menu
+## Description
 The application uses Amica's API to get the menu in JSON format and displays it in a mobile device. A user can browse previous and next dates as long as the menu exists for the selected date. The application detects a language of the device and displays menu and application texts in English or Finnish accordingly.
 
 ## Product backlog
